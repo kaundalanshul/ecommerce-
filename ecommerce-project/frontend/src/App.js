@@ -36,11 +36,15 @@ const PublicRoute = ({ children }) => {
 };
 
 function App() {
-  const [theme, setTheme] = useState(() => localStorage.getItem('theme') || 'dark');
+  const [theme, setTheme] = useState(() => {
+    const saved = localStorage.getItem('theme_v2');
+    return saved === 'light' ? 'light' : 'dark';
+  });
 
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme);
-    localStorage.setItem('theme', theme);
+    localStorage.setItem('theme_v2', theme);
+    localStorage.removeItem('theme');
   }, [theme]);
 
   const toggleTheme = () => {

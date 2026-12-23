@@ -1063,8 +1063,8 @@
 
 .promo-code-box {
   background: var(--bg-white);
-  color: #4f46e5;
-  border: 1px solid #c7d2fe;
+  color: var(--text-dark);
+  border: 1px solid var(--border);
   font-weight: 900;
   font-size: 12px;
   padding: 3px 8px;
@@ -1073,9 +1073,9 @@
 }
 
 [data-theme='dark'] .promo-code-box {
-  background: #1e1b4b;
-  color: #a5b4fc;
-  border-color: #6366f1;
+  background: #1a1a1a;
+  color: #fafafa;
+  border-color: #3a3a3a;
 }
 
 /* ============================================================

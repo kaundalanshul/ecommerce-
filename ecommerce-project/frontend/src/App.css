@@ -390,7 +390,7 @@ body {
 .auth-submit {
   margin-top: 10px;
   background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
-  color: #fff;
+  color: var(--primary-foreground);
   border: none;
   border-radius: var(--radius);
   padding: 14px;
@@ -568,7 +568,7 @@ body {
 .products-search-btn {
   padding: 11px 20px;
   background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
-  color: #fff;
+  color: var(--primary-foreground);
   border: none;
   border-radius: var(--radius);
   font-size: 14px;
@@ -830,7 +830,7 @@ body {
 
 .products-view-btn:hover {
   background: var(--primary);
-  color: #fff;
+  color: var(--primary-foreground);
   transform: translateY(-1px);
   box-shadow: 0 4px 12px var(--primary-glow);
 }
@@ -840,7 +840,7 @@ body {
   padding: 9px 12px;
   border-radius: var(--radius);
   background: linear-gradient(135deg, var(--primary), var(--primary-dark));
-  color: #fff;
+  color: var(--primary-foreground);
   border: none;
   font-size: 13px;
   font-weight: 600;
@@ -1167,7 +1167,7 @@ body {
   flex: 1;
   padding: 14px 20px;
   background: linear-gradient(135deg, var(--primary), var(--primary-dark));
-  color: #fff;
+  color: var(--primary-foreground);
   border: none;
   border-radius: var(--radius);
   font-size: 15px;
@@ -1327,7 +1327,7 @@ body {
   border: none;
   border-radius: var(--radius);
   background: linear-gradient(135deg, var(--primary), var(--primary-dark));
-  color: #fff;
+  color: var(--primary-foreground);
   font-weight: 700;
   cursor: pointer;
   transition: var(--transition-smooth);
@@ -1717,7 +1717,7 @@ body {
   width: 100%;
   padding: 15px;
   background: linear-gradient(135deg, var(--primary), var(--primary-dark));
-  color: #fff;
+  color: var(--primary-foreground);
   border: none;
   border-radius: var(--radius);
   font-size: 15px;
@@ -1776,7 +1776,7 @@ body {
   display: inline-block;
   padding: 13px 30px;
   background: linear-gradient(135deg, var(--primary), var(--primary-dark));
-  color: #fff;
+  color: var(--primary-foreground);
   border-radius: var(--radius);
   text-decoration: none;
   font-weight: 700;
@@ -1974,7 +1974,7 @@ body {
 .subcategory-pill.active {
   background: linear-gradient(135deg, var(--primary), var(--primary-dark));
   border-color: var(--primary);
-  color: #fff;
+  color: var(--primary-foreground);
   box-shadow: 0 4px 12px var(--primary-glow);
 }
 
