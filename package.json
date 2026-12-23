@@ -1,7 +1,7 @@
 {
-  "name": "grocery-store-monorepo",
+  "name": "ecommerce-monorepo",
   "version": "1.0.0",
-  "description": "Grocery store monorepo root package for Render deployment",
+  "description": "Ecommerce monorepo root package for Render deployment",
   "main": "ecommerce-project/backend/server.js",
   "scripts": {
     "build": "cd ecommerce-project/backend && npm install",
