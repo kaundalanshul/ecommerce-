@@ -564,6 +564,28 @@ const Products = ({ theme, onToggleTheme }) => {
             <p className="catalog-subtitle">
               Groceries, apparel, gear and home staples curated for daily life. Free delivery over ₹999 and easy returns.
             </p>
+            <div>
+              <Link
+                to="/sneaker-hero"
+                style={{
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: 8,
+                  marginTop: 4,
+                  padding: '8px 14px',
+                  borderRadius: 9999,
+                  border: '1px solid var(--cat-border-strong)',
+                  background: 'var(--cat-surface)',
+                  color: 'var(--cat-fg)',
+                  fontSize: 13,
+                  fontWeight: 500,
+                  textDecoration: 'none',
+                  transition: 'background 0.15s ease, color 0.15s ease',
+                }}
+              >
+                Featured drop: Kestrel Vapor Pace 3 →
+              </Link>
+            </div>
           </header>
 
           {/* Main Grid: Sticky Sidebar + Results */}

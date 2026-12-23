@@ -14,6 +14,7 @@ import { WishlistProvider } from './context/WishlistContext';
 import Wishlist from './pages/Wishlist';
 import Checkout from './pages/Checkout';
 import Payment from './pages/Payment';
+import SneakerShowcase from './pages/SneakerShowcase';
 import './App.css';
 
 // Helper component for protecting routes that require authentication
@@ -64,6 +65,7 @@ function App() {
                 <Route path="/wishlist" element={<ProtectedRoute><Wishlist theme={theme} onToggleTheme={toggleTheme} /></ProtectedRoute>} />
                 <Route path="/checkout" element={<ProtectedRoute><Checkout theme={theme} onToggleTheme={toggleTheme} /></ProtectedRoute>} />
                 <Route path="/payment" element={<ProtectedRoute><Payment theme={theme} onToggleTheme={toggleTheme} /></ProtectedRoute>} />
+                <Route path="/sneaker-hero" element={<SneakerShowcase theme={theme} onToggleTheme={toggleTheme} />} />
                 <Route path="*" element={<Navigate to="/" replace />} />
               </Routes>
             </div>
